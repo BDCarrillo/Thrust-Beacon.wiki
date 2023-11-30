@@ -22,5 +22,5 @@ Final977 for a few modifier ideas
 
 Synirr for the Nexus integration and general support
 
-Drew720 and <<danimal>> for bouncing ideas
+Drew720 and \<\<danimal\>\> for bouncing ideas
 
