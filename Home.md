@@ -17,7 +17,10 @@ This mod seeks to break from the beacon-block based systems for broadcasting shi
 ***
 ### Credits:
 VengantMjolnir for the original idea to break from the beacons and mimic WC Radar rendering, code research, and their iconography
+
 Final977 for a few modifier ideas
+
 Synirr for the Nexus integration and general support
+
 Drew720 and <<danimal>> for bouncing ideas
 
