@@ -1,4 +1,8 @@
+### Location:
 Server settings are stored in the Storage folder of the world's save file.  Look for "ServerConfig.cfg"
+
+***
+### Fields:
 | Setting | Default | Description |
 | --- | --- | --- |
 | IncludePowerInSignal | true | If true, the current power output from batteries, engines, reactors, and solar will factor into the total signal emitted by a grid |
