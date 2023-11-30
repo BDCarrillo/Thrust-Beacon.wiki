@@ -6,7 +6,15 @@ Special Block Configurations are stored in the Storage folder of the world's sav
 Special block configurations serve to alter the signal output OR detection capability of the grid they are on.  They can have multiple attributes (noted below) attached to a subtype ID, meaning you can assign these values to vanilla or modded blocks.
 
 ***
-### Attributes:
+### Fields:
+| Name | Type | Description |
+| --- | --- | --- |
+| subTypeID | Text | Block subtypeID.  Can be a passive or functional block.  Functional blocks will be checked if enabled for any bonuses/effects |
+| SignalCooldown | Float | Additive to cooldown multipliers, a value of -0.05f would make a grid cooldown faster or 0.01f would make a grid cool down slower |
+| SignalRange | Float | Meters- Positive to make the grid this block is on detectable further, or negative to decrease the distance it can be detected |
+| SignalAccuracy | Float | WIP |
+| DetectionRange | Float | Meters- Positive to make detection of other grids possible at higher distances |
+| DetectionAccuracy | Float | WIP |
 
 
 ***
