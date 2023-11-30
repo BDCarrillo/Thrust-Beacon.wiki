@@ -46,3 +46,8 @@ If true, the current heat output of all weapons on the grid will factor into the
 If weapon heat is include
 
 * **SendSignalDataToSuits** Default: false //If false, characters outside of grids will not get beacon updates
+
+| Setting | Default | Description |
+| --- | --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
