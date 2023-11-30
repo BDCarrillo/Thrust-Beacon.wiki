@@ -3,7 +3,7 @@ Signal Producer Configurations are stored in the Storage folder of the world's s
 
 ***
 ### Overview:
-Signal Producers include anything that can produce power or thrust.  The current output is divided by the given divisor value to add to the overall signal output.  If a producer does not have an accompanying configuration, the defaults specified in the Server Configuration will be used.
+Signal Producers can include anything that can produce power or thrust.  The current output is divided by the given divisor value to add to the overall signal output.  If a producer does not have an entry in this config file, the defaults specified in the Server Configuration will be used.
 
 ***
 ### Fields:
