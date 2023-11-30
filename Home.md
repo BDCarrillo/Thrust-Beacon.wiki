@@ -1,1 +1,14 @@
-Welcome to the Thrust-Beacon wiki!
+### Overview
+This mod seeks to break from the beacon-block based systems for broadcasting ship locations with a new UI look and more server-level options.  The intent is to loosely mimic detectability by sensors inherent to each grid, modified by specialty blocks.  Depending on settings, the signal output of a grid can be based on the current thrust, current power, and/or weapon heat.
+
+Servers have three areas to customize:
+[Server Settings](https://github.com/BDCarrillo/Thrust-Beacon/wiki/Server-Settings)
+[Signal Producers](https://github.com/BDCarrillo/Thrust-Beacon/wiki/Signal-Producer-Configurations)
+[Special Blocks](https://github.com/BDCarrillo/Thrust-Beacon/wiki/Special-Block-Configurations)
+
+Credits:
+VengantMjolnir for the original idea to break from the beacons and mimic WC Radar rendering, code research, and their iconography
+Final977 for a few modifier ideas
+Synirr for the Nexus integration and general support
+Drew720 and <<danimal>> for bouncing ideas
+
