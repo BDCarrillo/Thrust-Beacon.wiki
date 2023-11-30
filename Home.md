@@ -1,7 +1,10 @@
 ### Overview
 This mod seeks to break from the beacon-block based systems for broadcasting ship locations with a new UI look and more server-level options.  The intent is to loosely mimic detectability by sensors inherent to each grid, modified by specialty blocks.  Depending on settings, the signal output of a grid can be based on the current thrust, current power, and/or weapon heat.
 
-The server monitors each grid, recalculating their signal output each second, and sends a minimal amount of data to each client in range of a grid for them to draw the symbology.  This eliminates the common disparity between client and server settings found in beacon based scripts, as servers cannot directly set beacon ranges.
+The server monitors each grid, recalculating their signal output over time, and sends a minimal amount of data to each client in range of a grid for them to draw the symbology locally.  This eliminates the common disparity between client and server settings found in beacon based scripts, as servers cannot directly set beacon ranges.
+
+# Nerdy details
+Server load is spread over time as grid updates occur on a randomized time, but no greater than every second.  Players are evaluated for updates when the last two digits of their identityID matches the current tick, meaning an approx 99 tick update cycle but with the total player population distributed over time. 
 
 ***
 ### Client display settings:
