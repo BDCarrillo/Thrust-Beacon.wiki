@@ -1,9 +1,15 @@
 ### Location:
 Special Block Configurations are stored in the Storage folder of the world's save file. Look for "BlockConfig.cfg"
 
+***
 ### Overview:
+Special block configurations serve to alter the signal output OR detection capability of the grid they are on.  They can have multiple attributes (noted below) attached to a subtype ID, meaning you can assign these values to vanilla or modded blocks.
+
+***
+### Attributes:
 
 
+***
 ### Samples:
 The sample below is written automatically when first loading the mod, with the following descriptions:
 
@@ -47,3 +53,4 @@ The sample below is written automatically when first loading the mod, with the f
   </cfg>
 </BlockConfigDict>
 ```
+
