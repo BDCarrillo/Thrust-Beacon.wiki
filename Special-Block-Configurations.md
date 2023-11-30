@@ -7,6 +7,7 @@ Special block configurations serve to alter the signal output OR detection capab
 
 ***
 ### Fields:
+
 | Name | Type | Description |
 | --- | --- | --- |
 | subTypeID | Text | Block subtypeID.  Can be a passive or functional block.  Functional blocks will be checked if enabled for any bonuses/effects |
