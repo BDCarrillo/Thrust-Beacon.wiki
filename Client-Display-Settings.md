@@ -13,11 +13,13 @@ Hit "Enter" to bring up the chat window, and then hit F2.  Click on "Mod Setting
 | - | - |
 | Hide Signals within Xm | Click to change the distance to hide signals closer than the given value |
 | Suppress signals if detected by WC | Click to cycle whether items detected by WeaponCore will have symbols drawn.  If using WC Radar, set this to true to prevent overlaps |
-| Fade out after X seconds | Click to set how much time a signal should stay bright (IE you're received updates) before beginning to fade |
+| Fade out after X seconds | Click to set how much time a signal should stay bright (IE you're received updates) and how slowly it should fade out |
 | Stop displaying after X seconds | Click to set how much time to display a signal after no more updates are received (IE last location is known, but no other updates are coming in) |
 | Purge signal record after X minutes | Set how long to retain information after updates stop completely |
 | - | - |
 | Reset all settings | Does what it says on the tin |
+
+As an example, if you want to keep the "last known" signal displayed solidly for longer, you would increase the Fade Out time up to the Stop displaying time.
 
 
 
