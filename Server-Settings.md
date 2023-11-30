@@ -1,7 +1,7 @@
 Server settings are stored in the Storage folder of the world's save file.  Look for "ServerConfig.cfg"
 
-* **IncludePowerInSignal **= true,
-* **DefaultPowerDivisor **= 600, //Default power divisor if no other value is specified
+* **IncludePowerInSignal ** = true,
+* **DefaultPowerDivisor ** = 600, //Default power divisor if no other value is specified
 * **IncludeThrustInSignal **= true,
 * DefaultThrustDivisor = 600, //Default thrust divisor if no other value is specified
 * LargeGridCooldownRate = 0.95f, //Previous signal is multiplied by this per 59 tick cycle (unless freshly calc'd value is > than old value)
