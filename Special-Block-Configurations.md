@@ -1,5 +1,17 @@
+### Location:
+Special Block Configurations are stored in the Storage folder of the world's save file. Look for "BlockConfig.cfg"
+
+### Overview:
 
 
+### Samples:
+The sample below is written automatically when first loading the mod, with the following descriptions:
+
+**heatsinkExample**  This would emulate a passive heat sink, which improves the cooldown rate but does add a fixed 1km to signal as the thermal emission/reflective surface would be more easily detected
+
+**detectionAntenna**  This would emulate a passive antenna that adds 5KM to the range to detect other grids, but the risk of bouncing signals back increases the range to detect this grid by 2.5KM
+
+**stealthDrive**  This would emulate an actively powered internal heatsink (aka Mass Effect Normandy), decreasing detection range by 10km but at the cost of slower cooldown, degraded range of your sensors by 2.5km, and high energy cost to have active (idle vs active energy set via SBC on a functional block type)
 
 ```            
 <?xml version="1.0" encoding="utf-16"?>
