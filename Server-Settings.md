@@ -49,5 +49,4 @@ If weapon heat is include
 
 | Setting | Default | Description |
 | --- | --- | --- |
-
 | IncludePowerInSignal | true | If true, the current power output from batteries, engines, reactors, and solar will factor into the total signal emitted by a grid |
