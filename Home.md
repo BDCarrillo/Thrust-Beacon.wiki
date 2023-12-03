@@ -9,6 +9,8 @@ The server monitors each grid, recalculating their signal output over time, and 
 ### Nerdy details
 Server load is spread over time as grid updates occur on a randomized time, but no greater than every second.  Players are evaluated for updates when the last two digits of their identityID matches the current tick, meaning a 100 tick update cycle but with the total player population distributed over time.  If a grid is in range of the player, it's added to a temporary list.  Once all grids are evaluated, that temporary list is sent to the player.  Once unpacked from the network, those grids are either updated if existing or added to the players internal grid list.  Every tick that internal grid list is iterated for drawing symbols.  If no updates are received on a particular grid, the symbol will begin to fade and eventually be removed from the internal grid list.
 
+Every 5 minutes the server will write a log showing the number of grid signal recalcs, average time between those recalcs, number of player iterations, and number of packets sent.
+
 ***
 ### Client display settings:
 
