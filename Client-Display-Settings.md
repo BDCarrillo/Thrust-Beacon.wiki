@@ -1,5 +1,5 @@
 ### Accessing the menu:
-Hit "Enter" to bring up the chat window, and then hit F2.  Click on "Mod Settings" in the top left.
+Hit "Enter" to bring up the chat window, and then hit F2.  Click on "Mod Settings" in the top left.  These settings will persist across different worlds/save games.
 
 | Control | Description |
 | --- | --- |
