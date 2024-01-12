@@ -26,3 +26,9 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | Distance4 | 300,000 (int) | Broadcast distance max for the fourth label/symbol category |
 | Distance5 | 400,000 (int) | Broadcast distance max for the fifth label/symbol category.  Note anything exceeding this will be the sixth label/symbol category |
 | Label1 | "Idle Sig" | Text label for first label/symbol category |
+| Label2 | "Small Sig" | Text label for second label/symbol category |
+| Label3 | "Medium Sig" | Text label for third label/symbol category |
+| Label4 | "Large Sig" | Text label for fourth label/symbol category |
+| Label5 | "Huge Sig" | Text label for fifth label/symbol category |
+| Label6 | "Massive Sig" | Text label for sixth label/symbol category |
+| LabelShutdown | "OVERHEAT - SHUTDOWN" | Text label for anything that is "overheated" or otherwise "shut down" |
