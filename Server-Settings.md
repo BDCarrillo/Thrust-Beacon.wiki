@@ -25,3 +25,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | Distance3 | 200,000 (int) | Broadcast distance max for the third label/symbol category |
 | Distance4 | 300,000 (int) | Broadcast distance max for the fourth label/symbol category |
 | Distance5 | 400,000 (int) | Broadcast distance max for the fifth label/symbol category.  Note anything exceeding this will be the sixth label/symbol category |
+| Label1 | "Idle Sig" | Text label for first label/symbol category |
