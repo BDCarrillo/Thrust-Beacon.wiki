@@ -32,3 +32,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | Label5 | "Huge Sig" | Text label for fifth label/symbol category |
 | Label6 | "Massive Sig" | Text label for sixth label/symbol category |
 | LabelShutdown | "OVERHEAT - SHUTDOWN" | Text label for anything that is "overheated" or otherwise "shut down" |
+| UpdateBeaconOnControlledGrid | false | If true, each client in control of a grid will post signal updates to one beacon within the controlled grid group |
