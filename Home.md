@@ -6,12 +6,23 @@ This mod seeks to break from the beacon-block based systems for broadcasting shi
 
 The server monitors each grid, recalculating their signal output over time, and sends a minimal amount of data to each client in range of a grid for them to draw the symbology locally.
 
+### Cool New Features (*TM)
+* Lots of stuff for server operators to customize
+* Small symbols and offscreen indicators
+* Options to deconflict with WC Radar so there isn't extra stuff drawn over objects
+* Server options to include factors for weapon heat and shield HP in signal generation
+* Server options for custom blocks to increase/decrease signal output or detection ability
+* Player options for customization of display
+* Players see the broadcast distance of their grid on-screen, no need for a toolbar slot for a beacon
+* Optional support for beacons on player-controlled grids (mostly for MES/NPC detection purposes)
+
 ### Resolved shortfalls with existing beacon-based scripts
-* -Server inability to authoritatively set broadcast range is no longer a concern
-* -Potential interference by players/scripts eliminated
-* -Projections with beacons turned off may build in a state that caused some beacon scripts to not run will no longer have an impact
-* -Subgridded items are now accounted for properly
-* -Some beacon-based scripts ran per-block, multiplying the workload and number of signals shown 
+* Server inability to authoritatively set broadcast range is no longer a concern
+* Potential interference by players/scripts eliminated
+* Projections with beacons turned off may build in a state that caused some beacon scripts to not run will no longer have an impact
+* Subgridded items are now accounted for properly
+* Some beacon-based scripts ran per-block, multiplying the workload and number of signals shown 
+* Variance between what different players see based on the different time indexes the legacy script was running on
 
 
 ### Nerdy details
