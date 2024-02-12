@@ -7,10 +7,15 @@ This mod seeks to break from the beacon-block based systems for broadcasting shi
 The server monitors each grid, recalculating their signal output over time, and sends a minimal amount of data to each client in range of a grid for them to draw the symbology locally.
 
 ### Resolved shortfalls with existing beacon-based scripts
+
 -Server inability to authoritatively set broadcast range is no longer a concern
+
 -Potential interference by players/scripts eliminated
+
 -Projections with beacons turned off may build in a state that caused some beacon scripts to not run will no longer have an impact
+
 -Subgridded items are now accounted for properly
+
 -Some beacon-based scripts ran per-block, multiplying the workload and number of signals shown 
 
 
