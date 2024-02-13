@@ -6,7 +6,7 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | Setting | Default | Description |
 | --- | --- | --- |
 | IncludePowerInSignal | true | If true, the current power output from batteries, engines, reactors, and solar will factor into the total signal emitted by a grid |
-| DefaultPowerDivisor | 120000 (int) | The current output power of power producers is divided by this value to add to signal.  For example, a 300 MW LG Large Reactor output / 600 would add 2.5KM of broadcast distance to the total signal.  Note that you can customize this value per-block via the signal producers config |
+| DefaultPowerDivisor | 120000 (int) | The current output power of power producers is divided by this value to add to signal.  For example, a 300 MW LG Large Reactor output / 120000 would add 2.5KM of broadcast distance to the total signal.  Note that you can customize this value per-block via the signal producers config |
 | IncludeThrustInSignal | true | If true, the current thrust output of all thrusters on the grid will factor into the total signal emitted by a grid |
 | DefaultThrustDivisor | 600 (int) | The current output thrust of thrusters in newtons is divided by this value to add to signal.  For example, a LG Large Ion puts out 4.3MN of thrust / 600 would add a bit over 7KM to the total signal output.  Note that you can customize this value per-block via the signal producers config |
 | LargeGridCooldownRate | 0.95f (float) | This defines how quickly signal degrades (when the output is less than the current signal) for large grids.  The signal is multiplied by this value every second |
