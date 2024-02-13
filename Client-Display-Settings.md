@@ -1,3 +1,6 @@
+### Getting a more detailed log for your current grid:
+Type "/beacon stats" and the server will send over detailed information on how the various aspects are contributing to the signal your grid is generating.  May take up to a second, given latency and time waiting for the next grid recalc.
+
 ### Accessing the menu:
 Hit "Enter" to bring up the chat window, and then hit F2.  Click on "Mod Settings" in the top left.  These settings will persist across different worlds/save games.
 
