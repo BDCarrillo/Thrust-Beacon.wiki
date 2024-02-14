@@ -1,6 +1,6 @@
 ### Overview
 
-[Test Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3046287818)
+[Workshop Link to Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3046287818)
 
 This mod seeks to break from the beacon-block based systems for broadcasting ship locations with a new UI look and more server-level options.  The intent is to loosely mimic detectability by sensors inherent to each grid, modified by specialty blocks.  Depending on settings, the signal output of a grid can be the influenced by the current thrust, current power, shield HP, and/or weapon heat.
 
