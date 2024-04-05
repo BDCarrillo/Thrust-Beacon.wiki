@@ -34,3 +34,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | LabelShutdown | "OVERHEAT - SHUTDOWN" | Text label for anything that is "overheated" or otherwise "shut down" |
 | UpdateBeaconOnControlledGrid | false | If true, each client in control of a grid will post signal updates to one beacon within the controlled grid group.  Beacons tagged for updates will have [PRI] amended to their name.  Only recommended if NPCs are present that will react to beacon signals |
 | SuppressShutdownForNPCs | false | If true, NPC factions won't be subject to shutdown for signals going over maximum.  NPC factions are defined as those that don't accept humans (factions SBC option) or those that do not contain any humans |
+| SuppressSignalForNPCs | false | If true, NPC owned grids won't contribute to signals (generates a zero signal).  NPC factions are defined the same as above.
