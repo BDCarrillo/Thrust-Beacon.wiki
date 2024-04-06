@@ -46,6 +46,8 @@ Once unpacked from the network, those grids are either updated if existing or ad
 
 [Special Blocks](https://github.com/BDCarrillo/Thrust-Beacon/wiki/Special-Block-Configurations)
 
+[Default Client Settings (for new folks)](https://github.com/BDCarrillo/Thrust-Beacon/wiki/Server-Default-Client-Settings)
+
 ***
 ### Credits:
 VengantMjolnir for the original idea to break from the beacons and mimic WC Radar rendering, code research, and their iconography
