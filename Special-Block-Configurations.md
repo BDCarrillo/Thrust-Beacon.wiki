@@ -31,36 +31,28 @@ The sample below is written automatically when first loading the mod, with the f
 
 ```            
 <?xml version="1.0" encoding="utf-16"?>
-<BlockConfigDict xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <cfg>
-    <dictionary>
-      <item>
-        <Key>heatsinkExample</Key>
-        <Value>
-          <subTypeID>heatsinkExample</subTypeID>
-          <SignalCooldown>-0.02</SignalCooldown>
-          <SignalRange>1000</SignalRange>
-        </Value>
-      </item>
-      <item>
-        <Key>detectionAntenna</Key>
-        <Value>
-          <subTypeID>detectionAntenna</subTypeID>
-          <SignalRange>2500</SignalRange>
-          <DetectionRange>5000</DetectionRange>
-        </Value>
-      </item>
-      <item>
-        <Key>stealthDrive</Key>
-        <Value>
-          <subTypeID>stealthDrive</subTypeID>
-          <SignalCooldown>0.01</SignalCooldown>
-          <SignalRange>-10000</SignalRange>
-          <DetectionRange>-2500</DetectionRange>
-        </Value>
-      </item>
-    </dictionary>
-  </cfg>
-</BlockConfigDict>
+<ArrayOfBlockConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <BlockConfig>
+    <subTypeID>heatsinkExample</subTypeID>
+    <SignalCooldown>-0.02</SignalCooldown>
+    <SignalRange>1000</SignalRange>
+  </BlockConfig>
+  <BlockConfig>
+    <subTypeID>detectionAntenna</subTypeID>
+    <SignalRange>2500</SignalRange>
+    <DetectionRange>5000</DetectionRange>
+  </BlockConfig>
+  <BlockConfig>
+    <subTypeID>stealthDrive</subTypeID>
+    <SignalCooldown>0.01</SignalCooldown>
+    <SignalRange>-10000</SignalRange>
+    <DetectionRange>-2500</DetectionRange>
+  </BlockConfig>
+  <BlockConfig>
+    <subTypeID>iffModule</subTypeID>
+    <SignalRange>5000</SignalRange>
+    <DetailRange>0.1</DetailRange>
+  </BlockConfig>
+</ArrayOfBlockConfig>
 ```
 
