@@ -23,6 +23,7 @@ The server monitors each grid, recalculating their signal output over time, and 
 * Subgridded items are now accounted for properly
 * Some beacon-based scripts ran per-block, multiplying the workload and number of signals shown 
 * Variance between what different players see based on the different time indexes the legacy script was running on
+* Planets in LOS will block signals
 
 
 ### Nerdy details
