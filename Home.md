@@ -15,6 +15,7 @@ The server monitors each grid, recalculating their signal output over time, and 
 * Player options for customization of display
 * Players see the broadcast distance of their grid on-screen, no need for a toolbar slot for a beacon
 * Optional support for beacons on player-controlled grids (mostly for MES/NPC detection purposes)
+* Signals can be combined (server level option/settings) and will bump up the size per combined signal.  This allows for masking some fleet maneuvers or deceptions via a group of smaller craft "appearing" to be something larger.
 
 ### Resolved shortfalls with existing beacon-based scripts
 * Server inability to authoritatively set broadcast range is no longer a concern
