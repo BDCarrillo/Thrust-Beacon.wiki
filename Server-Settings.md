@@ -37,3 +37,5 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | SuppressSignalForNPCs | false | If true, NPC owned grids won't contribute to signals (generates a zero signal).  NPC factions are defined the same as above. |
 | EnableDataMasking | false | If true, grids above the DataMaskingRange will appear as neutral/unknown |
 | DataMaskingRange | 0.75f | Percent of signal range above which to mask data, and below which to reveal data.  For example a SPRT grid outputting a signal of 100km would appear as an unknown from 75-100km, but SPRT below 75km.  Can be additively modified by blocks using the DetailRange field.  Does not apply to grids in your faction |
+| CombineRange | 5000 | Meters, if signals are within this distance of eachother and beyond the combine beyond minimum, they will be combined.  0 disables combining. |
+| CombineBeyond | 75000 | Meters, signals inside this distance will never be combined.  0 disables combining. |
