@@ -42,3 +42,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | CombineIncrementSize | true | If enabled, each combined grid will bump up the signal size to the next bracket |
 | CombineIncludeQuantity | false | If enabled, the quantity of combined signals will be shown, ie "5x ABC.Signal" |
 | EnablePlanetOcclusion | true | If enabled, planets in LOS of a signal will block them |
+| EnableBroadcastMirroringForNPCs | false | If enabled, NPC grids will have a signal output that mirrors their antenna or beacon range at minimum. |
