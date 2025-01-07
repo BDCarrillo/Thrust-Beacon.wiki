@@ -43,3 +43,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | CombineIncludeQuantity | false | If enabled, the quantity of combined signals will be shown, ie "5x ABC.Signal" |
 | EnablePlanetOcclusion | true | If enabled, planets in LOS of a signal will block them |
 | EnableBroadcastMirroringForNPCs | false | If enabled, NPC grids will have a signal output that mirrors their antenna or beacon range at minimum. |
+| EnableBroadcastMirroring | false | If enabled, player grids will have a signal output that mirrors their antenna or beacon range at minimum. |
