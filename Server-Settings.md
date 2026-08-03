@@ -45,4 +45,4 @@ Server settings are stored in the Storage folder of the world's save file.  Look
 | EnableBroadcastMirroringForNPCs | false | If enabled, NPC grids will have a signal output (SuppressSignalForNPCs must be false) that mirrors their antenna or beacon range at minimum.  IE if their mod calculated signal output is 10km, but they have an antenna set to 15km, 15km will be used. |
 | EnableBroadcastMirroring | false | If enabled, player grids will have a signal output that mirrors their antenna or beacon range at minimum (see description above) |
 | IncludeMassInSignal | false| If true, the mass of a non-static grid will factor into the signal generation |
-| DefaultMassDivisor | 120000 (int) | The current mass of the non-static grid is divided by this value to add to signal |
+| DefaultMassDivisor | 20 (int) | The current mass of the non-static grid is divided by this value to add to signal.  For example a 10,000kg grid would produce a 500m signal with the default value. |
